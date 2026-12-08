@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A-V Nails | Centro especializado en uñas en Valladolid</title>
+<meta name="description" content="A-V Nails, centro especializado en uñas en Valladolid. Manicura tradicional y semipermanente, uñas de polygel, pedicura y nail art. Reserva tu cita por WhatsApp.">
+<meta property="og:title" content="A-V Nails | Uñas en Valladolid">
+<meta property="og:description" content="Manicura, polygel, pedicura y nail art con cita previa en Avenida de Palencia 4, Valladolid.">
+<meta property="og:image" content="https://avnails.github.io/img/francesa-dorada-web.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1C1418">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NailSalon","name":"A-V Nails","image":"https://avnails.github.io/img/azul-noche-web.jpg","telephone":"+34679722510","address":{"@type":"PostalAddress","streetAddress":"Avenida de Palencia 4","addressLocality":"Valladolid","addressCountry":"ES"},"url":"https://avnails.github.io/","sameAs":["https://www.instagram.com/avnails__v/"]}
+</script>
+<style>
+:root{
+  --ink:#1C1418;
+  --pearl:#FBF7F6;
+  --blush:#F2DADF;
+  --lacquer:#1F2654;
+  --gold:#B08D57;
+  --mute:#6E5F65;
+  --line:rgba(28,20,24,.14);
+  --serif:"Bodoni Moda", "Didot", Georgia, serif;
+  --sans:"Manrope", system-ui, sans-serif;
+  --wrap:min(1180px, 92vw);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--pearl);-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--lacquer);outline-offset:3px}
+.wrap{width:var(--wrap);margin-inline:auto}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.4rem,5vw,4rem)}
+h3{font-size:1.6rem}
+.lede{color:var(--mute);max-width:46ch}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;gap:.6rem;padding:1rem 1.6rem;border-radius:999px;font-weight:600;font-size:.98rem;text-decoration:none;border:1px solid transparent;transition:background .2s,color .2s,border-color .2s;cursor:pointer;font-family:var(--sans)}
+.btn-wa{background:var(--lacquer);color:#fff}
+.btn-wa:hover{background:#151a3d}
+.btn-line{border-color:var(--ink);color:var(--ink);background:transparent}
+.btn-line:hover{background:var(--ink);color:var(--pearl)}
+.btn svg{width:20px;height:20px;flex:none}
+
+/* header */
+header.top{position:sticky;top:0;z-index:50;background:rgba(251,247,246,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:1rem}
+.brand{font-family:var(--serif);font-size:1.7rem;text-decoration:none;font-style:italic;white-space:nowrap}
+.brand b{font-style:normal;font-weight:500}
+nav.menu{display:flex;gap:2rem;font-size:.95rem}
+nav.menu a{text-decoration:none;color:var(--mute)}
+nav.menu a:hover{color:var(--ink)}
+.top .btn{padding:.7rem 1.2rem;font-size:.9rem}
+@media (max-width:860px){nav.menu{display:none}.top .btn span{display:none}.top .btn{padding:.7rem}}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(2.5rem,6vw,5rem) 0 clamp(3rem,7vw,6rem)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,5vw,5rem);align-items:center}
+.hero h1{font-size:clamp(4.6rem,13vw,11.5rem);line-height:.86;font-style:italic;letter-spacing:-.035em}
+.hero h1 .row2{display:block;font-style:normal;font-weight:500;padding-left:.55em;color:var(--lacquer)}
+.hero .intro{margin-top:2rem;font-size:1.2rem;max-width:34ch}
+.hero .ctas{margin-top:2.2rem;display:flex;flex-wrap:wrap;gap:.8rem}
+.hero .addr{margin-top:2rem;font-size:.92rem;color:var(--mute)}
+.nail{position:relative;justify-self:center;width:min(100%,430px);aspect-ratio:3/4.1}
+.nail video,.nail img{width:100%;height:100%;object-fit:cover;clip-path:url(#almond)}
+.nail::after{content:"";position:absolute;inset:-14px;background:var(--blush);clip-path:url(#almond);z-index:-1}
+.nail .tag{position:absolute;left:-1.5rem;bottom:2.2rem;background:var(--pearl);padding:.8rem 1.1rem;border-radius:14px;font-size:.88rem;box-shadow:0 12px 30px rgba(31,38,84,.14);max-width:220px}
+.nail .tag strong{display:block;font-family:var(--serif);font-size:1.15rem;font-weight:500}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.nail{width:min(80%,360px)}.nail .tag{left:-.5rem}}
+
+/* services */
+.services{padding:clamp(4rem,8vw,7rem) 0;background:var(--ink);color:var(--pearl)}
+.services .head{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:end;margin-bottom:3.5rem}
+.services .lede{color:#cbbcc2}
+.carta{list-style:none;border-top:1px solid rgba(251,247,246,.2)}
+.carta li{display:grid;grid-template-columns:1.1fr 1.6fr auto;gap:2rem;align-items:center;padding:1.8rem 0;border-bottom:1px solid rgba(251,247,246,.2)}
+.carta h3{font-size:clamp(1.6rem,2.6vw,2.2rem)}
+.carta h3 em{color:var(--gold)}
+.carta p{color:#cbbcc2;max-width:52ch}
+.carta a{color:var(--pearl);text-decoration:none;font-size:.92rem;font-weight:600;border-bottom:1px solid var(--gold);padding-bottom:2px;white-space:nowrap}
+.carta a:hover{color:var(--gold)}
+@media (max-width:860px){.services .head{grid-template-columns:1fr}.carta li{grid-template-columns:1fr;gap:.6rem}}
+
+/* gallery */
+.work{padding:clamp(4rem,8vw,7rem) 0}
+.work .head{display:flex;justify-content:space-between;align-items:end;gap:2rem;flex-wrap:wrap;margin-bottom:3rem}
+.grid{columns:3 280px;column-gap:1.1rem}
+.grid button{display:block;width:100%;margin-bottom:1.1rem;border:0;padding:0;background:none;cursor:zoom-in;break-inside:avoid;border-radius:6px;overflow:hidden}
+.grid img{width:100%;height:auto;transition:transform .6s ease}
+.grid button:hover img{transform:scale(1.03)}
+
+/* reels */
+.reels{padding:0 0 clamp(4rem,8vw,7rem)}
+.reels .row{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin-top:2.5rem}
+.reel{position:relative;border-radius:6px;overflow:hidden;background:var(--ink);aspect-ratio:9/14}
+.reel video{width:100%;height:100%;object-fit:cover}
+.reel .play{position:absolute;inset:0;display:grid;place-items:center;border:0;background:linear-gradient(transparent 55%,rgba(28,20,24,.55));cursor:pointer;color:#fff}
+.reel .play span{width:68px;height:68px;border-radius:50%;background:rgba(251,247,246,.92);display:grid;place-items:center}
+.reel .play svg{width:22px;height:22px;fill:var(--ink);margin-left:4px}
+.reel .cap{position:absolute;left:1rem;bottom:1rem;right:1rem;font-family:var(--serif);font-size:1.3rem;color:#fff;pointer-events:none;text-align:left}
+.reel.playing .play,.reel.playing .cap{display:none}
+@media (max-width:760px){.reels .row{grid-template-columns:1fr 1fr}.reels .row .reel:last-child{display:none}}
+
+/* studio */
+.studio{background:var(--blush);padding:clamp(4rem,8vw,7rem) 0}
+.studio .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.studio .photos{display:grid;grid-template-columns:1.3fr 1fr;gap:1rem;align-items:end}
+.studio .photos img{border-radius:6px;width:100%;object-fit:cover}
+.studio .photos img:first-child{aspect-ratio:3/4}
+.studio .photos img:last-child{aspect-ratio:3/4;margin-bottom:3rem}
+.studio p{margin-top:1.4rem;max-width:48ch}
+.studio .logo{width:150px;border-radius:50%;margin-top:2rem;aspect-ratio:1;object-fit:cover}
+@media (max-width:860px){.studio .wrap{grid-template-columns:1fr}}
+
+/* booking */
+.book{padding:clamp(4rem,8vw,7rem) 0}
+.book .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem)}
+.steps{list-style:none;margin-top:2.5rem;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:3.2rem 1fr;gap:1rem;padding:1.2rem 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);font-family:var(--serif);font-size:2.2rem;line-height:1;color:var(--gold);font-style:italic}
+.steps strong{display:block;font-weight:600}
+.steps span{color:var(--mute);font-size:.98rem}
+form.wa{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(1.5rem,3vw,2.5rem);display:grid;gap:1.1rem;align-self:start}
+form.wa h3{font-size:2rem;margin-bottom:.3rem}
+label{display:grid;gap:.4rem;font-size:.9rem;font-weight:600}
+input,select,textarea{font:inherit;font-weight:400;font-size:1rem;padding:.85rem 1rem;border:1px solid var(--line);border-radius:10px;background:var(--pearl);color:var(--ink);width:100%}
+textarea{min-height:96px;resize:vertical}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+form.wa .btn{justify-content:center;margin-top:.4rem}
+form.wa small{color:var(--mute);text-align:center}
+@media (max-width:860px){.book .wrap{grid-template-columns:1fr}.two{grid-template-columns:1fr}}
+
+/* visit */
+.visit{padding:0 0 clamp(4rem,8vw,7rem)}
+.visit .card{display:grid;grid-template-columns:1fr 1.3fr;border-radius:18px;overflow:hidden;background:var(--lacquer);color:#fff}
+.visit .info{padding:clamp(2rem,4vw,3.5rem);display:grid;gap:1.4rem;align-content:center}
+.visit .info p{color:#d4d6ea}
+.visit .info a.ig{color:#fff;font-weight:600}
+.visit iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3)}
+.visit .btn-wa{background:var(--pearl);color:var(--ink);justify-self:start}
+.visit .btn-wa:hover{background:var(--blush)}
+@media (max-width:860px){.visit .card{grid-template-columns:1fr}}
+
+/* faq */
+.faq{padding:0 0 clamp(4rem,8vw,7rem)}
+.faq .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:3rem}
+details{border-top:1px solid var(--line);padding:1.3rem 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-family:var(--serif);font-size:1.4rem;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+summary::after{content:"+";color:var(--gold);transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{margin-top:.8rem;color:var(--mute);max-width:60ch}
+@media (max-width:860px){.faq .wrap{grid-template-columns:1fr}}
+
+footer{background:var(--ink);color:#cbbcc2;padding:3rem 0 6rem;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;align-items:center}
+footer .brand{color:var(--pearl);font-size:2rem}
+
+/* floating whatsapp */
+.fab{position:fixed;right:20px;bottom:20px;z-index:60;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.25);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab svg{width:34px;height:34px;fill:#fff}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(18,12,15,.94);z-index:100;display:none;place-items:center;padding:4vh 4vw}
+.lb.open{display:grid}
+.lb img{max-height:92vh;max-width:92vw;width:auto;border-radius:4px}
+.lb button{position:absolute;background:none;border:0;color:#fff;font-size:2.4rem;cursor:pointer;padding:1rem;line-height:1;font-family:var(--serif)}
+.lb .x{top:1rem;right:1.5rem}.lb .prev{left:1rem;top:50%;transform:translateY(-50%)}.lb .next{right:1rem;top:50%;transform:translateY(-50%)}
+
+/* one orchestrated entrance, hero only */
+@media (prefers-reduced-motion:no-preference){
+  .hero h1 span{display:block;animation:rise 1s cubic-bezier(.2,.7,.2,1) both}
+  .hero h1 .row2{animation-delay:.15s}
+  .nail{animation:grow 1.3s cubic-bezier(.2,.7,.2,1) .2s both}
+  @keyframes rise{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+  @keyframes grow{from{opacity:0;transform:translateY(30px) scale(.96)}to{opacity:1;transform:none}}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" aria-hidden="true" style="position:absolute">
+  <clipPath id="almond" clipPathUnits="objectBoundingBox">
+    <path d="M0.5,0 C0.83,0.05 1,0.3 1,0.58 L1,0.93 Q1,1 0.93,1 L0.07,1 Q0,1 0,0.93 L0,0.58 C0,0.3 0.17,0.05 0.5,0 Z"/>
+  </clipPath>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio">A-V <b>nails</b></a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#trabajos">Trabajos</a>
+      <a href="#estudio">El estudio</a>
+      <a href="#reservar">Reservar</a>
+      <a href="#visitanos">Ubicación</a>
+    </nav>
+    <a class="btn btn-wa" data-wa="Hola A-V Nails, quiero reservar una cita." href="https://wa.me/34679722510" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.6 1.9 6.6L3 29l7-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7C28.8 8.6 23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.6 4.8 10.6 10.6S21.9 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+      <span>Reservar cita</span>
+    </a>
+  </div>
+</header>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1><span>A-V</span><span class="row2">nails</span></h1>
+      <p class="intro">Centro especializado en uñas en Valladolid. Manicura, polygel y pedicura con un acabado que dura y se nota.</p>
+      <div class="ctas">
+        <a class="btn btn-wa" data-wa="Hola A-V Nails, quiero reservar una cita." href="https://wa.me/34679722510" target="_blank" rel="noopener">
+          <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.6 1.9 6.6L3 29l7-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7C28.8 8.6 23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.6 4.8 10.6 10.6S21.9 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+          Reservar por WhatsApp
+        </a>
+        <a class="btn btn-line" href="#trabajos">Ver trabajos</a>
+      </div>
+      <p class="addr">Avenida de Palencia 4, Valladolid. Atención con cita previa.</p>
+    </div>
+    <div class="nail">
+      <video src="video/francesa-dorada.mp4" poster="img/poster-francesa.jpg" autoplay muted loop playsinline aria-label="Francesa blanca con detalles de pan de oro, hecha en el estudio"></video>
+      <div class="tag"><strong>Francesa dorada</strong>Hilos de pan de oro sobre base nude</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="wrap">
+    <div class="head">
+      <h2>Servicios</h2>
+      <p class="lede">Cada servicio incluye preparación de cutícula y limado a tu forma preferida: almendra, cuadrada, redonda o coffin. Pregunta el precio y te respondemos por WhatsApp.</p>
+    </div>
+    <ul class="carta">
+      <li><h3>Manicura <em>tradicional</em></h3><p>Limpieza, forma, hidratación y esmaltado clásico. Ideal para cambiar de color cuando quieras.</p><a data-wa="Hola, quiero información y precio de la manicura tradicional." href="https://wa.me/34679722510" target="_blank" rel="noopener">Consultar precio</a></li>
+      <li><h3>Manicura <em>semipermanente</em></h3><p>Esmalte en gel curado con lámpara: brillo intenso y color que aguanta semanas sin desconcharse.</p><a data-wa="Hola, quiero información y precio de la manicura semipermanente." href="https://wa.me/34679722510" target="_blank" rel="noopener">Consultar precio</a></li>
+      <li><h3>Uñas de <em>polygel</em></h3><p>Alargamiento o refuerzo ligero y resistente, con acabado natural. Perfecto para uñas frágiles o para ganar largo.</p><a data-wa="Hola, quiero información y precio de las uñas de polygel." href="https://wa.me/34679722510" target="_blank" rel="noopener">Consultar precio</a></li>
+      <li><h3>Pedicura <em>tradicional</em></h3><p>Cuidado completo de pies: uñas, cutículas, durezas e hidratación, con esmaltado clásico.</p><a data-wa="Hola, quiero información y precio de la pedicura tradicional." href="https://wa.me/34679722510" target="_blank" rel="noopener">Consultar precio</a></li>
+      <li><h3>Pedicura <em>semipermanente</em></h3><p>El mismo cuidado de la pedicura, con esmalte en gel para lucir pies perfectos durante más tiempo.</p><a data-wa="Hola, quiero información y precio de la pedicura semipermanente." href="https://wa.me/34679722510" target="_blank" rel="noopener">Consultar precio</a></li>
+      <li><h3>Diseño y <em>nail art</em></h3><p>Francesa, detalles dorados, flores, estrellas y diseños de temporada. Trae tu foto de referencia y lo creamos contigo.</p><a data-wa="Hola, quiero un diseño de nail art. ¿Me ayudas con el precio?" href="https://wa.me/34679722510" target="_blank" rel="noopener">Consultar precio</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="work" id="trabajos">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Trabajos recientes</h2>
+        <p class="lede" style="margin-top:1rem">Fotos reales del estudio. Toca cualquier imagen para verla en alta resolución.</p>
+      </div>
+      <a class="btn btn-line" href="https://www.instagram.com/avnails__v/" target="_blank" rel="noopener">Ver más en Instagram</a>
+    </div>
+    <div class="grid" id="grid">
+      <button data-hd="img/azul-noche-hd.jpg"><img src="img/azul-noche-web.jpg" alt="Uñas almendradas azul noche con estrellas doradas" loading="lazy" width="1000" height="1778"></button>
+      <button data-hd="img/rojo-navidad-hd.jpg"><img src="img/rojo-navidad-web.jpg" alt="Manicura semipermanente roja con destellos dorados" loading="lazy" width="1000" height="1333"></button>
+      <button data-hd="img/francesa-dorada-hd.jpg"><img src="img/francesa-dorada-web.jpg" alt="Francesa blanca con hilos de pan de oro" loading="lazy" width="1000" height="1333"></button>
+      <button data-hd="img/navidad-collage-hd.jpg"><img src="img/navidad-collage-web.jpg" alt="Diseños navideños en rojo y blanco" loading="lazy" width="1000" height="1778"></button>
+      <button data-hd="img/azul-flor-hd.jpg"><img src="img/azul-flor-web.jpg" alt="Uñas azul marino con flor pintada a mano sobre base nude" loading="lazy" width="1000" height="1333"></button>
+    </div>
+  </div>
+</section>
+
+<section class="reels" aria-label="Vídeos">
+  <div class="wrap">
+    <h2>En movimiento</h2>
+    <div class="row">
+      <div class="reel"><video src="video/polygel-navidad.mp4" poster="img/poster-polygel.jpg" playsinline loop muted preload="none"></video><button class="play" aria-label="Reproducir vídeo de polygel navideño"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button><p class="cap">Polygel navideño</p></div>
+      <div class="reel"><video src="video/azul-noche.mp4" poster="img/poster-azul-noche.jpg" playsinline loop muted preload="none"></video><button class="play" aria-label="Reproducir vídeo de uñas azul noche"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button><p class="cap">Azul noche</p></div>
+      <div class="reel"><video src="video/estudio.mp4" poster="img/poster-estudio.jpg" playsinline loop muted preload="none"></video><button class="play" aria-label="Reproducir vídeo del estudio"><span><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span></button><p class="cap">El estudio</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="studio" id="estudio">
+  <div class="wrap">
+    <div class="photos">
+      <img src="img/estudio-web.jpg" alt="Estudio de A-V Nails con pared de rosas" loading="lazy">
+      <img src="img/estudio-luz-web.jpg" alt="Puesto de trabajo con lámpara y materiales" loading="lazy">
+    </div>
+    <div>
+      <h2>Un rincón tranquilo para ti</h2>
+      <p>En A-V Nails trabajamos con cita previa para dedicarte el tiempo que tus manos necesitan. Sin prisas, con material preparado para cada clienta y un espacio pensado para que desconectes mientras te cuidamos.</p>
+      <p>Nos encantan los detalles: un hilo de oro, una flor pintada a mano, el tono justo para cada temporada.</p>
+      <img class="logo" src="img/logo-av-nails-web.jpg" alt="Logotipo de A-V Nails" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="book" id="reservar">
+  <div class="wrap">
+    <div>
+      <h2>Reserva tu cita</h2>
+      <p class="lede" style="margin-top:1rem">La forma más rápida es por WhatsApp. Te contestamos personalmente.</p>
+      <ol class="steps">
+        <li><div><strong>Escríbenos</strong><span>Rellena el formulario o pulsa el botón verde. Se abre WhatsApp con tu mensaje listo.</span></div></li>
+        <li><div><strong>Elige servicio y diseño</strong><span>Cuéntanos qué te apetece o envíanos una foto de referencia.</span></div></li>
+        <li><div><strong>Confirmamos tu hora</strong><span>Te proponemos día y hora y te esperamos en el estudio.</span></div></li>
+      </ol>
+    </div>
+    <form class="wa" id="waform">
+      <h3>Pedir cita</h3>
+      <label>Nombre<input name="nombre" required autocomplete="given-name" placeholder="Tu nombre"></label>
+      <label>Servicio
+        <select name="servicio">
+          <option>Manicura tradicional</option>
+          <option>Manicura semipermanente</option>
+          <option>Uñas de polygel</option>
+          <option>Pedicura tradicional</option>
+          <option>Pedicura semipermanente</option>
+          <option>Diseño y nail art</option>
+        </select>
+      </label>
+      <div class="two">
+        <label>Día preferido<input type="date" name="dia"></label>
+        <label>Franja
+          <select name="franja"><option>Mañana</option><option>Tarde</option><option>Me da igual</option></select>
+        </label>
+      </div>
+      <label>Comentario<textarea name="nota" placeholder="Color, forma, diseño o cualquier detalle"></textarea></label>
+      <button class="btn btn-wa" type="submit">Enviar por WhatsApp</button>
+      <small>Se abrirá WhatsApp con tu solicitud. No guardamos tus datos.</small>
+    </form>
+  </div>
+</section>
+
+<section class="visit" id="visitanos">
+  <div class="wrap">
+    <div class="card">
+      <div class="info">
+        <h2>Visítanos</h2>
+        <p>Avenida de Palencia 4<br>Valladolid, España</p>
+        <p>Atención con cita previa. Escríbenos y te damos hora.</p>
+        <p>WhatsApp: <a href="https://wa.me/34679722510" style="color:#fff">+34 679 72 25 10</a><br>Instagram: <a class="ig" href="https://www.instagram.com/avnails__v/" target="_blank" rel="noopener">@avnails__v</a></p>
+        <a class="btn btn-wa" href="https://www.google.com/maps/search/?api=1&query=Avenida+de+Palencia+4+Valladolid" target="_blank" rel="noopener">Cómo llegar</a>
+      </div>
+      <iframe title="Mapa de A-V Nails en Valladolid" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Avenida%20de%20Palencia%204%2C%20Valladolid&z=16&output=embed"></iframe>
+    </div>
+  </div>
+</section>
+
+<section class="faq" aria-label="Preguntas frecuentes">
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+      <details><summary>¿Necesito cita previa?</summary><p>Sí. Trabajamos con cita para atenderte sin esperas. Pídela por WhatsApp y te proponemos el hueco que mejor te venga.</p></details>
+      <details><summary>¿Cuánto dura el semipermanente?</summary><p>Normalmente entre dos y tres semanas, según el crecimiento de tu uña y tu día a día.</p></details>
+      <details><summary>¿Qué diferencia hay entre polygel y semipermanente?</summary><p>El semipermanente es un esmalte en gel sobre tu uña natural. El polygel construye o refuerza la uña, así que permite alargarla y darle más resistencia.</p></details>
+      <details><summary>¿Puedo llevar un diseño de referencia?</summary><p>Claro. Envíanos la foto por WhatsApp antes de la cita y lo preparamos contigo.</p></details>
+      <details><summary>¿Retiráis semipermanente o polygel de otro centro?</summary><p>Sí, coméntalo al reservar para reservarte el tiempo necesario.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="#inicio">A-V <b>nails</b></a>
+    <p>Centro especializado en uñas. Avenida de Palencia 4, Valladolid.<br>WhatsApp +34 679 72 25 10 · <a href="https://www.instagram.com/avnails__v/" target="_blank" rel="noopener">Instagram</a></p>
+    <p>© <span id="y">2026</span> A-V Nails</p>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Hola A-V Nails, quiero reservar una cita." href="https://wa.me/34679722510" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.6 1.9 6.6L3 29l7-2.2c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.7 12.7-12.7C28.8 8.6 23 3 16 3zm0 23.2c-2 0-3.9-.6-5.5-1.6l-.4-.2-4.1 1.3 1.3-4-.3-.4c-1.1-1.7-1.7-3.7-1.7-5.7C5.3 9.8 10.1 5 16 5s10.6 4.8 10.6 10.6S21.9 26.2 16 26.2zm5.8-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+</a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+  <button class="x" aria-label="Cerrar">×</button>
+  <button class="prev" aria-label="Anterior">‹</button>
+  <img alt="">
+  <button class="next" aria-label="Siguiente">›</button>
+</div>
+
+<script>
+const WA='34679722510';
+document.querySelectorAll('[data-wa]').forEach(a=>{a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(a.dataset.wa)});
+document.getElementById('y').textContent=new Date().getFullYear();
+
+document.getElementById('waform').addEventListener('submit',e=>{
+  e.preventDefault();const f=new FormData(e.target);
+  let t='Hola A-V Nails, soy '+f.get('nombre')+'. Quiero pedir cita para: '+f.get('servicio')+'.';
+  if(f.get('dia')){const d=new Date(f.get('dia')+'T12:00');t+=' Día preferido: '+d.toLocaleDateString('es-ES',{weekday:'long',day:'numeric',month:'long'})+'.'}
+  t+=' Franja: '+f.get('franja')+'.';
+  if(f.get('nota'))t+=' Comentario: '+f.get('nota');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(t),'_blank');
+});
+
+document.querySelectorAll('.reel').forEach(r=>{
+  const v=r.querySelector('video');
+  r.querySelector('.play').addEventListener('click',()=>{v.play();r.classList.add('playing');v.controls=true});
+});
+
+const items=[...document.querySelectorAll('#grid button')];const lb=document.getElementById('lb');const li=lb.querySelector('img');let cur=0;
+const show=i=>{cur=(i+items.length)%items.length;li.src=items[cur].dataset.hd;li.alt=items[cur].querySelector('img').alt};
+items.forEach((b,i)=>b.addEventListener('click',()=>{show(i);lb.classList.add('open');lb.querySelector('.x').focus()}));
+lb.querySelector('.x').onclick=()=>{lb.classList.remove('open');items[cur].focus()};
+lb.querySelector('.prev').onclick=()=>show(cur-1);lb.querySelector('.next').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.querySelector('.x').click()});
+document.addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key==='Escape')lb.querySelector('.x').click();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+</script>
+</body>
+</html>
